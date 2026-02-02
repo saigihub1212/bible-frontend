@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useEffect, useState, useRef } from 'react';
 import { webSocketService } from '../services/websocket/websocket.service';
-import { WS_URL } from '../constants/baseUrl';
+import { WS_URL } from '../config/api';
 
 interface WebSocketContextType {
   isConnected: boolean;

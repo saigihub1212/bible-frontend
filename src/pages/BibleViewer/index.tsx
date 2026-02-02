@@ -9,6 +9,7 @@ import { PREDEFINED_HIGHLIGHTS } from "../../utils/markdown/highlights";
 import Markdown from 'react-markdown'
 import styled from "styled-components";
 import { useI18n } from "../../i18n/hooks";
+import { API_URL } from "../../config/api";
 
 import "./index.css";
 import "github-markdown-css/github-markdown-light.css";
@@ -104,7 +105,7 @@ const BibleViewer = () => {
 
   const sendMetadataToBackend = async (chaptersData: ChapterDTO[]) => {
     try {
-      const response = await fetch('/api/save-book-metadata', {
+      const response = await fetch(`${API_URL}/api/save-book-metadata`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
